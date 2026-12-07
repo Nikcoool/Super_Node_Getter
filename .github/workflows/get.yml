@@ -19,12 +19,12 @@ jobs:
         git config --global user.name "github-actions[bot]"
 
     - name: Install dependencies
-      run: pip install requests
+      run: pip install requests pyyaml
 
     - name: Run Python script
       run: |
         cd APIs/
-        python get.py
+        python3 get.py
 
     - name: Check for changes
       run: |
